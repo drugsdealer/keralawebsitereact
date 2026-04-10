@@ -1,0 +1,5 @@
+{
+  "installCommand": "cd kerala-react && npm ci --include=dev",
+  "buildCommand": "cd kerala-react && npm run build",
+  "outputDirectory": "kerala-react/dist"
+}
